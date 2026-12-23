@@ -1,0 +1,21 @@
+Character models • CC BY 4.0
+Original GLBs renamed only. Scale, ground alignment, rigging and animation applied at runtime.
+
+characters/gojo/body.glb
+freefire new gojo coal model
+KAKASHI (https://sketchfab.com/amansoyal781)
+https://sketchfab.com/3d-models/freefire-new-gojo-coal-model-9e038135ac014b1a998799ff0f99477a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+characters/sukuna/body.glb
+Sukuna
+Aliza tiktok (https://sketchfab.com/Aliza.tiktok)
+https://sketchfab.com/3d-models/sukuna-940846a909234971a6caca556ad8b490
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+models/mahoraga.glb
+JJK MAHORAGA V3 BY: o-DV89-o
+ulrickturpin20 (https://sketchfab.com/Reposted)
+https://sketchfab.com/3d-models/jjk-mahoraga-v3-by-o-dv89-o-9709fb3acb284190b9dfdafcb68f4a9f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+

@@ -1,0 +1,371 @@
+[
+ {
+  "node": "Block_109",
+  "id": "109",
+  "label": "SHIBUYA 109",
+  "material": "concrete",
+  "x": -40,
+  "z": -37.5,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_jr_hk_Hachiko",
+  "id": "jr_hk_Hachiko",
+  "label": "Hachiko",
+  "material": "concrete",
+  "x": 40,
+  "z": 34,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_jr_hk_Tokyu",
+  "id": "jr_hk_Tokyu",
+  "label": "Tokyu",
+  "material": "concrete",
+  "x": 37,
+  "z": 65,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_jr_hk_Viaduct",
+  "id": "jr_hk_Viaduct",
+  "label": "Viaduct",
+  "material": "concrete",
+  "x": 69,
+  "z": 33,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_qfront",
+  "id": "qfront",
+  "label": "QFRONT",
+  "material": "glass",
+  "x": 40,
+  "z": -34,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_01",
+  "id": "sc_01",
+  "label": "Shibuya 01",
+  "material": "concrete",
+  "x": -68,
+  "z": -32,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_02",
+  "id": "sc_02",
+  "label": "Shibuya 02",
+  "material": "glass",
+  "x": -68,
+  "z": -69,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_03",
+  "id": "sc_03",
+  "label": "Shibuya 03",
+  "material": "concrete",
+  "x": -34,
+  "z": -69,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_04",
+  "id": "sc_04",
+  "label": "Shibuya 04",
+  "material": "glass",
+  "x": -32,
+  "z": -105,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_05",
+  "id": "sc_05",
+  "label": "Shibuya 05",
+  "material": "concrete",
+  "x": -62,
+  "z": -106,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_06",
+  "id": "sc_06",
+  "label": "Shibuya 06",
+  "material": "glass",
+  "x": -33,
+  "z": -134,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_07",
+  "id": "sc_07",
+  "label": "Shibuya 07",
+  "material": "concrete",
+  "x": -32,
+  "z": 32,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_08",
+  "id": "sc_08",
+  "label": "Shibuya 08",
+  "material": "glass",
+  "x": -63,
+  "z": 32,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_09",
+  "id": "sc_09",
+  "label": "Shibuya 09",
+  "material": "concrete",
+  "x": -32,
+  "z": 64,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_10",
+  "id": "sc_10",
+  "label": "Shibuya 10",
+  "material": "glass",
+  "x": -63,
+  "z": 64,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_11",
+  "id": "sc_11",
+  "label": "Shibuya 11",
+  "material": "concrete",
+  "x": -33,
+  "z": 106,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_12",
+  "id": "sc_12",
+  "label": "Shibuya 12",
+  "material": "glass",
+  "x": 69,
+  "z": -32,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_13",
+  "id": "sc_13",
+  "label": "Shibuya 13",
+  "material": "concrete",
+  "x": 33,
+  "z": -65,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_14",
+  "id": "sc_14",
+  "label": "Shibuya 14",
+  "material": "glass",
+  "x": 65,
+  "z": -65,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_15",
+  "id": "sc_15",
+  "label": "Shibuya 15",
+  "material": "concrete",
+  "x": 33,
+  "z": -106,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_16",
+  "id": "sc_16",
+  "label": "Shibuya 16",
+  "material": "glass",
+  "x": 65,
+  "z": -106,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_17",
+  "id": "sc_17",
+  "label": "Shibuya 17",
+  "material": "concrete",
+  "x": 33,
+  "z": -135,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_18",
+  "id": "sc_18",
+  "label": "Shibuya 18",
+  "material": "glass",
+  "x": 67,
+  "z": 66,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_19",
+  "id": "sc_19",
+  "label": "Shibuya 19",
+  "material": "concrete",
+  "x": -65,
+  "z": 106,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_20",
+  "id": "sc_20",
+  "label": "Shibuya 20",
+  "material": "glass",
+  "x": -33,
+  "z": 135,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_21",
+  "id": "sc_21",
+  "label": "Shibuya 21",
+  "material": "concrete",
+  "x": 33,
+  "z": 106,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_22",
+  "id": "sc_22",
+  "label": "Shibuya 22",
+  "material": "glass",
+  "x": 65,
+  "z": 106,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_23",
+  "id": "sc_23",
+  "label": "Shibuya 23",
+  "material": "glass",
+  "x": 33,
+  "z": 135,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_24",
+  "id": "sc_24",
+  "label": "Shibuya 24",
+  "material": "concrete",
+  "x": -106,
+  "z": -33,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_25",
+  "id": "sc_25",
+  "label": "Shibuya 25",
+  "material": "glass",
+  "x": -106,
+  "z": -65,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_26",
+  "id": "sc_26",
+  "label": "Shibuya 26",
+  "material": "concrete",
+  "x": -136,
+  "z": -33,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_27",
+  "id": "sc_27",
+  "label": "Shibuya 27",
+  "material": "glass",
+  "x": 106,
+  "z": -33,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_28",
+  "id": "sc_28",
+  "label": "Shibuya 28",
+  "material": "concrete",
+  "x": 106,
+  "z": -65,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_29",
+  "id": "sc_29",
+  "label": "Shibuya 29",
+  "material": "glass",
+  "x": 136,
+  "z": -33,
+  "yaw": 0.0
+ },
+ {
+  "node": "Block_sc_30",
+  "id": "sc_30",
+  "label": "Shibuya 30",
+  "material": "glass",
+  "x": -106,
+  "z": 33,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_31",
+  "id": "sc_31",
+  "label": "Shibuya 31",
+  "material": "concrete",
+  "x": -106,
+  "z": 65,
+  "yaw": 1.570796
+ },
+ {
+  "node": "Block_sc_32",
+  "id": "sc_32",
+  "label": "Shibuya 32",
+  "material": "glass",
+  "x": -136,
+  "z": 33,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_33",
+  "id": "sc_33",
+  "label": "Shibuya 33",
+  "material": "concrete",
+  "x": 106,
+  "z": 33,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_34",
+  "id": "sc_34",
+  "label": "Shibuya 34",
+  "material": "glass",
+  "x": 106,
+  "z": 65,
+  "yaw": -1.570796
+ },
+ {
+  "node": "Block_sc_35",
+  "id": "sc_35",
+  "label": "Shibuya 35",
+  "material": "concrete",
+  "x": 136,
+  "z": 33,
+  "yaw": 3.141593
+ },
+ {
+  "node": "Block_sc_36",
+  "id": "sc_36",
+  "label": "Shibuya 36",
+  "material": "glass",
+  "x": -136,
+  "z": 65,
+  "yaw": 1.570796
+ }
+]
